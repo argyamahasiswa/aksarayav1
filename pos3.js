@@ -50,9 +50,9 @@ const bankSoal = [
   },
   {
     text: "Tata lan pasangna aksara Jawa kanggo tembung:",
-    latin: "Mahkota",
-    correctSequence: ["ꦩꦃ", "ꦏꦺꦴ", "ꦠ"],
-    bank: ["ꦩꦃ", "ꦏꦺꦴ", "ꦠ", "ꦩ", "ꦏ"],
+    latin: "Rahwana",
+    correctSequence: ["ꦫꦃ", "ꦮ", "ꦤ"],
+    bank: ["ꦫꦃ", "ꦏꦺꦴ", "ꦮ", "ꦩ", "ꦤ"],
   },
   {
     text: "Tata lan pasangna aksara Jawa kanggo tembung:",
