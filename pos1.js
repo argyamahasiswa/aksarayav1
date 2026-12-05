@@ -8,12 +8,12 @@ const bankSoal = [
     isTrue: true,
   },
   {
-    text: "Urutan aksara Jawa ing larikan kapisan yaiku: Ha, Na, Ca, Ra, Ka.",
+    text: "Urutan aksara Jawa ing larik kapisan yaiku: Ha, Na, Ca, Ra, Ka.",
     aksara: "ꦲ ꦤ ꦕ ꦫ ꦏ",
     isTrue: true,
   },
   {
-    text: "Larikan kapindho ing aksara carakan dibacutake dening aksara: Pa, Dha, Ja, Ya, Nya.",
+    text: "Larik kapindho ing aksara carakan dibacutake dening aksara: Pa, Dha, Ja, Ya, Nya.",
     aksara: "ꦥ ꦣ ꦗ ꦪ ꦚ",
     isTrue: false,
   },
@@ -28,19 +28,19 @@ const bankSoal = [
     isTrue: false,
   },
   {
-    text: "Filosofi 'Ha Na Ca Ra Ka' ing carakan Jawa nduweni teges yaiku \"Ana utusan\".",
-    aksara: "ꦲ ꦤ ꦕ ꦫ ꦏ",
+    text: "Susunan 20 aksara legena kaperang dadi 4 larik/baris, sing saben larik dumadi saka 5 aksara.",
+    aksara: "ꦲꦤꦕꦫꦏ - ꦢꦠꦱꦮꦭ - ꦥꦝꦗꦪꦚ - ꦩꦒꦧꦛꦔ o",
     isTrue: true,
   },
   {
-    text: "Larikan kaping telu ing aksara carakan yaiku: Pa, Dha, Ja, Ya, Nya.",
+    text: "Larik kaping telu ing aksara carakan yaiku: Pa, Dha, Ja, Ya, Nya.",
     aksara: "ꦥ ꦣ ꦗ ꦪ ꦚ",
     isTrue: true,
   },
   {
-    text: "Filosofi larikan pungkasan 'Ma Ga Ba Tha Nga' nduweni teges \"Padha padudon / Saling bertengkar\".",
-    aksara: "ꦩ ꦒ ꦧ ꦛ ꦔ",
-    isTrue: false,
+    text: "Aksara 'Ha' lan aksara 'La' nduweni wujud visual sing meh padha nanging posisine wolak-walik.",
+    aksara: "ꦲ ꦭ o",
+    isTrue: true,
   },
   {
     text: "Aksara 'Nga' iku minangka aksara pungkasan (urutan kaping 20) ing aksara Jawa legena.",
@@ -58,12 +58,11 @@ const bankSoal = [
     isTrue: true,
   },
   {
-    text: "Filosofi 'Pa Dha Ja Ya Nya' nduweni teges yaiku \"Padha dene kadidene / Sama kuatnya\".",
-    aksara: "ꦥ ꦣ ꦗ ꦪ ꦚ",
-    isTrue: true,
+    text: "Aji Saka ngripta susunan aksara Hanacaraka kanggo ngece kekalahane rong abdine.",
+    isTrue: false,
   },
   {
-    text: "Aksara 'Ta' lan 'Tha' nduweni bentuk lan artikulasi pengucapan sing padha.",
+    text: "Aksara 'Ta' lan 'Tha' nduweni wujud lan artikulasi pocapan sing padha.",
     aksara: "ꦠ ꦛ",
     isTrue: false,
   },
@@ -73,12 +72,12 @@ const bankSoal = [
     isTrue: true,
   },
   {
-    text: "Larikan kaping papat ing aksara carakan yaiku: Ma, Ga, Ba, Tha, Nga.",
+    text: "Larik kaping papat ing aksara carakan yaiku: Ma, Ga, Ba, Tha, Nga.",
     aksara: "ꦩ ꦒ ꦧ ꦛ ꦔ",
     isTrue: true,
   },
   {
-    text: "Aksara 'Ba' manggon ing larikan kapindho ing susunan carakan Jawa.",
+    text: "Aksara 'Ba' manggon ing larik kapindho ing susunan carakan Jawa.",
     aksara: "ꦧ",
     isTrue: false,
   },
@@ -93,12 +92,12 @@ const bankSoal = [
     isTrue: false,
   },
   {
-    text: "Aksara 'Wa' lan 'La' manggon ing pungkasan larikan kapindho (Da Ta Sa Wa La).",
+    text: "Aksara 'Wa' lan 'La' manggon ing pungkasan larik kapindho (Da Ta Sa Wa La).",
     aksara: "ꦮ ꦭ",
     isTrue: true,
   },
   {
-    text: "Aksara 'Ja' kalebu ing larikan kapisan ing carakan Jawa.",
+    text: "Aksara 'Ja' kalebu ing larik kapisan ing carakan Jawa.",
     aksara: "ꦗ",
     isTrue: false,
   },
